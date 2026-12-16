@@ -1,3 +1,12 @@
+> ## ⚠️ เอกสารนี้ล้าสมัยแล้ว — อย่าใช้เป็นคู่มือ
+>
+> เนื้อหาด้านล่างอธิบายการ deploy ด้วย **Netlify** และบอกว่ามี `index.html` /
+> `about.html` เป็นไฟล์จริงในโปรเจกต์ ซึ่ง **ทั้งสองอย่างไม่ตรงกับของจริงแล้ว**
+> ตอนนี้เว็บ deploy ผ่าน **Vercel** และหน้าเหล่านั้นถูก render จาก Serverless
+> Function ไม่ได้มีอยู่เป็นไฟล์
+>
+> ดูข้อมูลที่ถูกต้องได้ที่ [`CLAUDE.md`](CLAUDE.md) และ [`vercel.json`](vercel.json)
+
 # 🎬 The Manual Studio — Bangkok Photography & Film
 
 A professional portfolio website for The Manual Studio, powered by **Supabase** (database) and deployed to **Netlify** (hosting).
